@@ -1,0 +1,125 @@
+{
+  "profile": "maptr",
+  "prediction": "map_test/srcs/MapTRv1/test/maptr_nano_r18_110e/Sat_Sep_13_15_56_23_2025/pts_bbox/nuscmap_results.json",
+  "ground_truth": "/data1/data/nuscenes/nuscenes_map_anns_val.json",
+  "samples": 6019,
+  "missing_predictions": 0,
+  "axis": "y",
+  "roi_xy_m": [
+    30.0,
+    60.0
+  ],
+  "thresholds_m": [
+    0.5,
+    1.0,
+    1.5
+  ],
+  "normalized_pred": false,
+  "regions": {
+    "full": {
+      "mAP": 0.32356526077438136,
+      "classes": {
+        "divider": {
+          "predictions": 171932,
+          "ground_truth": 27332,
+          "AP_by_threshold": {
+            "0.5": 0.15859174685783056,
+            "1.0": 0.3675663020776751,
+            "1.5": 0.484570510600297
+          },
+          "AP": 0.33690951984526757
+        },
+        "ped_crossing": {
+          "predictions": 33577,
+          "ground_truth": 6406,
+          "AP_by_threshold": {
+            "0.5": 0.08061891207470342,
+            "1.0": 0.2764517261012598,
+            "1.5": 0.4244314479768946
+          },
+          "AP": 0.26050069538428594
+        },
+        "boundary": {
+          "predictions": 95441,
+          "ground_truth": 21050,
+          "AP_by_threshold": {
+            "0.5": 0.10825009859739693,
+            "1.0": 0.41994787694222635,
+            "1.5": 0.5916587257411482
+          },
+          "AP": 0.37328556709359056
+        }
+      }
+    },
+    "ahead": {
+      "mAP": 0.36362129892206796,
+      "classes": {
+        "divider": {
+          "predictions": 113950,
+          "ground_truth": 18789,
+          "AP_by_threshold": {
+            "0.5": 0.1984623903552459,
+            "1.0": 0.4009080479543007,
+            "1.5": 0.5122812374509143
+          },
+          "AP": 0.3705505585868203
+        },
+        "ped_crossing": {
+          "predictions": 20893,
+          "ground_truth": 4512,
+          "AP_by_threshold": {
+            "0.5": 0.11027840707925683,
+            "1.0": 0.3182389925014827,
+            "1.5": 0.46607700361062054
+          },
+          "AP": 0.29819813439712
+        },
+        "boundary": {
+          "predictions": 72393,
+          "ground_truth": 17382,
+          "AP_by_threshold": {
+            "0.5": 0.17945598376074479,
+            "1.0": 0.4650929732358538,
+            "1.5": 0.6217966543501919
+          },
+          "AP": 0.42211520378226347
+        }
+      }
+    },
+    "rear": {
+      "mAP": 0.32755333765763844,
+      "classes": {
+        "divider": {
+          "predictions": 109341,
+          "ground_truth": 17937,
+          "AP_by_threshold": {
+            "0.5": 0.2086832089293439,
+            "1.0": 0.41850373919350536,
+            "1.5": 0.5409630891930756
+          },
+          "AP": 0.3893833457719749
+        },
+        "ped_crossing": {
+          "predictions": 15607,
+          "ground_truth": 2645,
+          "AP_by_threshold": {
+            "0.5": 0.04631792839876884,
+            "1.0": 0.15685570492440698,
+            "1.5": 0.3010597221082154
+          },
+          "AP": 0.1680777851437971
+        },
+        "boundary": {
+          "predictions": 65852,
+          "ground_truth": 16550,
+          "AP_by_threshold": {
+            "0.5": 0.17053674080721232,
+            "1.0": 0.4706806561818977,
+            "1.5": 0.6343792491823199
+          },
+          "AP": 0.4251988820571433
+        }
+      }
+    }
+  }
+}
